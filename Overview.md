@@ -1,4 +1,4 @@
-Record forms a peer-to-peer network through [libp2p](https://github.com/libp2p/js-libp2p) & [bitboot](https://github.com/tintfoundation/bitboot) to exchange data either stored directly on [IPFS](https://ipfs.io/) (audio & artwork) or inside an unforgeable append-only (immutable) log. There are two main concepts used: Identities & Libraries
+Record forms a peer-to-peer network through [libp2p](https://github.com/libp2p/js-libp2p) & [bitboot](https://github.com/tintfoundation/bitboot) to exchange data either stored directly on [IPFS](https://ipfs.io/) (audio & artwork) or inside an unforgeable append-only (immutable) log. There are two main concepts used: **Identities & Libraries**
 
 **Identity**
 
@@ -14,6 +14,14 @@ Currently, the application supports using one identity along with one library. I
 
 Currently, there is no global registry of libraries. Discovery occurs by examining the social graph, by out-of-band sharing, or peer discovery on the network.
 
+**Replication / Synchronization ![synchronize](https://fonts.gstatic.com/s/i/materialicons/sync/v4/24px.svg)**
+
+Users choose which libraries to synchronize with and thus make them available for others. Because libraries are append-only and each entry links to the previous entry, replication is as simple as asking peers for the latest heads: entries that are not linked to by another entry.
+
+**Linking ![linking](https://fonts.gstatic.com/s/i/materialicons/link/v4/24px.svg)**
+
+Users choose which libraries to persist by linking them to their library. Additionally, this creates an entry that links to that library within their library making it discoverable to those synchronizing with them.
+
 ## Concepts In Depth
 
 **Peer Discovery**
@@ -23,11 +31,3 @@ Currently, peer discovery happens through 4 main ways: [MulticastDNS](https://gi
 **Entry & Data Structure**
 
 wip
-
-**Replication**
-
-Users choose which libraries to synchronize with and thus make them available for others. Because libraries are append-only and each entry links to the previous entry, replication is as simple as asking peers for the latest heads: entries that are not linked to by another entry.
-
-**Linking**
-
-Users choose which libraries to persist by linking them to their library. Additionally, this creates an entry that links to that library within their library making it discoverable to those synchronizing with them.
