@@ -1,1 +1,3 @@
-Welcome to the record-app wiki!
+## Table of Contents
+
+* [Overview](https://github.com/mistakia/record-app/wiki/Overview)
