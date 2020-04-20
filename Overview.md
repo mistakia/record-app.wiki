@@ -1,4 +1,4 @@
-Record forms a peer-to-peer network through [libp2p](https://github.com/libp2p/js-libp2p) & [bitboot](https://github.com/tintfoundation/bitboot) to exchange data either stored directly on [IPFS](https://ipfs.io/) (audio & artwork) or inside an unforgeable append-only (immutable) log. There are two main concepts used: **Identities & Libraries**
+Record forms a peer-to-peer network through [libp2p](https://github.com/libp2p/js-libp2p) & [bitboot](https://github.com/tintfoundation/bitboot) to exchange data using [IPFS](https://ipfs.io/).
 
 **Identity**
 
@@ -13,6 +13,10 @@ Only those in possession of the private key(s), as defined by the access control
 Currently, the application supports using one identity along with one library. In the future, users will be able to create multiple identities and libraries, including shared libraries where multiple identities are allowed to append valid entries along with adding and revoking access (More information on [access controllers](https://github.com/orbitdb/orbit-db-access-controllers)).
 
 Currently, there is no global registry of libraries. Discovery occurs by examining the social graph, by out-of-band sharing, or peer discovery on the network.
+
+**Peer**
+
+An instance of [record-node](https://github.com/mistakia/record-node). A peer can have many libraries.
 
 **Replication / Synchronization ![synchronize](https://fonts.gstatic.com/s/i/materialicons/sync/v4/24px.svg)**
 
